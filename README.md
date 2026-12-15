@@ -6,14 +6,14 @@ Targets the latest stable releases (as of December 2026):
 
 | Tool    | Version |
 | ------- | ------- |
-| Python  | 3.15 (3.15.3) |
+| Python  | 3.11–3.15 (3.15.3 latest) |
 | VS Code | 1.151 |
 
-> The repository name keeps its original `python3.13` prefix; the project itself now targets Python 3.15.
+> The repository name keeps its original `python3.13` prefix; the project supports Python 3.11 through 3.15 (development defaults to 3.15).
 
 ## Option 1: Local venv
 
-Requires Python 3.15 and VS Code 1.151 or newer.
+Requires Python 3.11–3.15 and VS Code 1.151 or newer.
 
 ```bash
 python3.15 -m venv .venv       # macOS/Linux
@@ -36,7 +36,7 @@ With Docker and the VS Code **Dev Containers** extension installed, run **Dev Co
 .devcontainer/devcontainer.json  Dev Container config (Python 3.15)
 .vscode/                         Workspace settings and recommended extensions
 .python-version                  Python version for pyenv/uv
-pyproject.toml                   Project metadata (requires-python >= 3.15)
+pyproject.toml                   Project metadata (requires-python >= 3.11)
 src/app/                         Application package
 tests/                           pytest tests
 ```
