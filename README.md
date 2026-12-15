@@ -16,7 +16,8 @@ Targets the latest stable releases (as of December 2026):
 Requires Python 3.15 and VS Code 1.151 or newer.
 
 ```bash
-python3.15 -m venv .venv
+python3.15 -m venv .venv       # macOS/Linux
+py -3.15 -m venv .venv         # Windows
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install --upgrade pip
 pip install -e ".[dev]"
